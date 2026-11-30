@@ -1,4 +1,4 @@
-Cognition's published documentation was checked on 27 Nov 2026. Product answers link to their sources. Where a detail depends on your agreement or deployment, **Confirm with Cognition**.
+Cognition's published documentation was checked on 30 Nov 2026. Product answers link to their sources. Where a detail depends on your agreement or deployment, **Confirm with Cognition**.
 
 ## Compliance and assurance
 
@@ -46,7 +46,7 @@ No. Devin's output is ordinary code, tests and documentation committed to your r
 ## Data handling
 
 ### Will our code or data be used to train a model?
-Not on Enterprise plans without your written consent. On paid plans, opting out of training also turns on zero data retention with the model providers.
+Cognition's Enterprise security page says that, by default, Cognition does not train its models on customer data or code, and refers Enterprise customers to their agreement. The general Security FAQ says paid-plan customers can opt out of training, which also turns on zero data retention with the model providers. **Confirm the training terms for a CMS agreement with Cognition.**
 
 Sources: [Enterprise security](https://docs.devin.ai/enterprise/security-access/security/enterprise-security), [Security FAQ](https://docs.devin.ai/admin/security)
 
