@@ -1,4 +1,4 @@
-Cognition's published documentation was checked on 7 Dec 2026. Product answers link to their sources. Where a detail depends on your agreement or deployment, **Confirm with Cognition**.
+Cognition's published documentation was checked on 8 Dec 2026. Product answers link to their sources. Where a detail depends on your agreement or deployment, **Confirm with Cognition**.
 
 ## Compliance and assurance
 
